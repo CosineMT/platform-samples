@@ -88,6 +88,7 @@ dependencies {
     implementation(project(":samples:media:video"))
     implementation(project(":samples:privacy:data"))
     implementation(project(":samples:privacy:permissions"))
+    implementation(project(":samples:privacy:credentialmanager"))
     implementation(project(":samples:privacy:transparency"))
     implementation(project(":samples:storage"))
     implementation(project(":samples:user-interface:appwidgets"))

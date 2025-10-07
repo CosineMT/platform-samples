@@ -63,6 +63,7 @@ import com.example.platform.privacy.permissions.Permissionless
 import com.example.platform.privacy.permissions.SinglePermission
 import com.example.platform.privacy.transparency.DataAccessSample
 import com.example.platform.privacy.transparency.ScreenshotDetectionSample
+import com.example.platform.privacy.credentialmanager.CredentialManagerDemoScreen
 import com.example.platform.shared.MinSdkBox
 import com.example.platform.storage.mediastore.MediaStoreQuerySample
 import com.example.platform.storage.mediastore.SelectedPhotosAccessSample
@@ -581,6 +582,14 @@ val SAMPLE_DEMOS by lazy {
             apiSurface = PrivacyPermissionsApiSurface,
             tags = listOf("Permissions"),
             content = { AndroidFragment<SinglePermission>() },
+        ),
+        ComposableSampleDemo(
+            id = "credential-manager",
+            name = "Credential Manager • Passkeys",
+            description = "Demonstrates unified sign-in and registration flows using Credential Manager with passkeys (WebAuthn).",
+            documentation = "https://developer.android.com/training/sign-in/credential-manager",
+            apiSurface = PrivacyCredentialManagerApiSurface,
+            content = { CredentialManagerDemoScreen() },
         ),
         ComposableSampleDemo(
             id = "data-access",
