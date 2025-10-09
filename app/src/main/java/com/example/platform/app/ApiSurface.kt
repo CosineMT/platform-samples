@@ -111,6 +111,12 @@ val PrivacyPermissionsApiSurface = ApiSurface(
     null,
 )
 
+val PrivacyCredentialManagerApiSurface = ApiSurface(
+    "privacy-credential-manager",
+    "Privacy Credential Manager",
+    "Passkeys and unified Credential Manager flows."
+)
+
 val PrivacyTransparencyApiSurface = ApiSurface(
     "privacy-transparency",
     "Privacy Transparency",
@@ -221,6 +227,7 @@ val API_SURFACES = listOf(
     MediaVideoApiSurface,
     PrivacyDataApiSurface,
     PrivacyPermissionsApiSurface,
+    PrivacyCredentialManagerApiSurface,
     PrivacyTransparencyApiSurface,
     StorageApiSurface,
     UserInterfaceAppWidgetsApiSurface,
